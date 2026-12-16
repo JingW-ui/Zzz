@@ -1,0 +1,16 @@
+{
+  "name": "zzz-adventure",
+  "version": "1.0.0",
+  "description": "Zzz: A Sleepy Adventure — a procedural p5.js + p5.brush sleep-science short film",
+  "scripts": {
+    "timeline": "node tools/mktimeline.mjs"
+  },
+  "license": "MIT",
+  "type": "module",
+  "private": "true",
+  "dependencies": {
+    "p5": "^2.3.4",
+    "p5.brush": "^2.2.3",
+    "puppeteer-core": "^25.12.0"
+  }
+}

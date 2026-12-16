@@ -1,0 +1,373 @@
+[
+ {
+  "start": 0,
+  "end": 2,
+  "text": "Every night, your brain puts on a show.",
+  "mood": "casual, intrigued",
+  "voice": "bm_george"
+ },
+ {
+  "start": 2,
+  "end": 4.1,
+  "text": "4 to 6 dreams a night.",
+  "mood": "informative",
+  "voice": "bm_george"
+ },
+ {
+  "start": 4.1,
+  "end": 6.3,
+  "text": "Most fade by morning.",
+  "mood": "slightly dramatic",
+  "voice": "bm_george"
+ },
+ {
+  "start": 6.3,
+  "end": 8.6,
+  "text": "Tonight, follow Zzz.",
+  "mood": "warm",
+  "voice": "bm_george"
+ },
+ {
+  "start": 8.6,
+  "end": 10.8,
+  "text": "A very sleepy little creature.",
+  "mood": "warm",
+  "voice": "bm_george"
+ },
+ {
+  "start": 10.8,
+  "end": 13.1,
+  "text": "What are dreams, really?",
+  "mood": "inviting",
+  "voice": "bm_george"
+ },
+ {
+  "start": 16,
+  "end": 18.3,
+  "text": "Sleep isn't shutting down.",
+  "mood": "calm",
+  "voice": "bm_george"
+ },
+ {
+  "start": 18.3,
+  "end": 20.8,
+  "text": "Your brain just switches modes —",
+  "mood": "explanatory",
+  "voice": "bm_george"
+ },
+ {
+  "start": 20.8,
+  "end": 23.1,
+  "text": "Like tuning a radio.",
+  "mood": "explanatory",
+  "voice": "bm_george"
+ },
+ {
+  "start": 23.1,
+  "end": 25.6,
+  "text": "Each station — a different dream.",
+  "mood": "curious",
+  "voice": "bm_george"
+ },
+ {
+  "start": 25.6,
+  "end": 28.3,
+  "text": "Drift deeper...",
+  "mood": "soft",
+  "voice": "bm_george"
+ },
+ {
+  "start": 28.3,
+  "end": 30.8,
+  "text": "The first dream begins.",
+  "mood": "mysterious",
+  "voice": "bm_george"
+ },
+ {
+  "start": 32,
+  "end": 33.9,
+  "text": "Welcome to NREM sleep.",
+  "mood": "friendly",
+  "voice": "bm_george"
+ },
+ {
+  "start": 33.9,
+  "end": 36,
+  "text": "Heart rate drops. Muscles relax.",
+  "mood": "educational",
+  "voice": "bm_george"
+ },
+ {
+  "start": 36,
+  "end": 37.5,
+  "text": "Those glowing shapes?",
+  "mood": "playful",
+  "voice": "bm_george"
+ },
+ {
+  "start": 37.5,
+  "end": 39.5,
+  "text": "Today's memories, being sorted.",
+  "mood": "gentle",
+  "voice": "bm_george"
+ },
+ {
+  "start": 39.5,
+  "end": 41.4,
+  "text": "Keep the good ones. Toss the rest.",
+  "mood": "decisive",
+  "voice": "bm_george"
+ },
+ {
+  "start": 41.6,
+  "end": 43.2,
+  "text": "But this is just the shallow end.",
+  "mood": "mysterious",
+  "voice": "bm_george"
+ },
+ {
+  "start": 44.2,
+  "end": 45.8,
+  "text": "Let's go deeper.",
+  "mood": "mysterious",
+  "voice": "bm_george"
+ },
+ {
+  "start": 48,
+  "end": 50.6,
+  "text": "Deep sleep. The repair zone.",
+  "mood": "steady",
+  "voice": "bm_george"
+ },
+ {
+  "start": 50.6,
+  "end": 53.3,
+  "text": "Growth hormone clocks in.",
+  "mood": "steady",
+  "voice": "bm_george"
+ },
+ {
+  "start": 53.3,
+  "end": 56.2,
+  "text": "Muscles mended. Bones strengthened.",
+  "mood": "educational",
+  "voice": "bm_george"
+ },
+ {
+  "start": 56.2,
+  "end": 59.1,
+  "text": "The cleanup crew sweeps out the debris.",
+  "mood": "steady",
+  "voice": "bm_george"
+ },
+ {
+  "start": 59.1,
+  "end": 61.9,
+  "text": "Out with the waste. In with the growth.",
+  "mood": "educational",
+  "voice": "bm_george"
+ },
+ {
+  "start": 61.9,
+  "end": 64.5,
+  "text": "Woken now? You'd feel groggy.",
+  "mood": "humorous",
+  "voice": "bm_george"
+ },
+ {
+  "start": 64.5,
+  "end": 67,
+  "text": "That's how deep this is.",
+  "mood": "relatable",
+  "voice": "bm_george"
+ },
+ {
+  "start": 67,
+  "end": 69.4,
+  "text": "But deep sleep can't last forever.",
+  "mood": "transition",
+  "voice": "bm_george"
+ },
+ {
+  "start": 69.4,
+  "end": 72,
+  "text": "Something strange is stirring.",
+  "mood": "suspenseful",
+  "voice": "bm_george"
+ },
+ {
+  "start": 72,
+  "end": 73.9,
+  "text": "Now something weird happens.",
+  "mood": "suspenseful",
+  "voice": "bm_george"
+ },
+ {
+  "start": 73.9,
+  "end": 75.9,
+  "text": "Welcome to REM sleep.",
+  "mood": "energetic",
+  "voice": "bm_george"
+ },
+ {
+  "start": 75.9,
+  "end": 78.1,
+  "text": "Random signals fire in the dark.",
+  "mood": "energetic",
+  "voice": "bm_george"
+ },
+ {
+  "start": 78.1,
+  "end": 80.4,
+  "text": "Your visual cortex stitches a story.",
+  "mood": "amused",
+  "voice": "bm_george"
+ },
+ {
+  "start": 80.4,
+  "end": 82.7,
+  "text": "A surprise exam at your middle school.",
+  "mood": "dread",
+  "voice": "bm_george"
+ },
+ {
+  "start": 82.7,
+  "end": 85.4,
+  "text": "Cramming for gaokao — with college classmates.",
+  "mood": "absurd",
+  "voice": "bm_george"
+ },
+ {
+  "start": 85.4,
+  "end": 87.4,
+  "text": "Your teeth start falling out.",
+  "mood": "nightmare",
+  "voice": "bm_george"
+ },
+ {
+  "start": 93.5,
+  "end": 97,
+  "text": "Real feelings. Zero logic.",
+  "mood": "amused",
+  "voice": "bm_george"
+ },
+ {
+  "start": 98.9,
+  "end": 101.2,
+  "text": "While you dream, your brain replays the day.",
+  "mood": "warm",
+  "voice": "bm_george"
+ },
+ {
+  "start": 102.3,
+  "end": 105.7,
+  "text": "Skills, facts, feelings — locked into long-term memory.",
+  "mood": "informative",
+  "voice": "bm_george"
+ },
+ {
+  "start": 106.5,
+  "end": 109.9,
+  "text": "People who live the same life dream similar dreams.",
+  "mood": "curious",
+  "voice": "bm_george"
+ },
+ {
+  "start": 112,
+  "end": 114.7,
+  "text": "One cycle: about 90 minutes.",
+  "mood": "rhythmic",
+  "voice": "bm_george"
+ },
+ {
+  "start": 114.7,
+  "end": 118.3,
+  "text": "REM grows longer all night.",
+  "mood": "rhythmic",
+  "voice": "bm_george"
+ },
+ {
+  "start": 118.3,
+  "end": 120.7,
+  "text": "A whole season of stories,",
+  "mood": "dramatic",
+  "voice": "bm_george"
+ },
+ {
+  "start": 120.7,
+  "end": 123.6,
+  "text": "Sometimes you almost surface.",
+  "mood": "playful",
+  "voice": "bm_george"
+ },
+ {
+  "start": 123.6,
+  "end": 126.5,
+  "text": "before your alarm goes off.",
+  "mood": "dramatic",
+  "voice": "bm_george"
+ },
+ {
+  "start": 126.5,
+  "end": 131,
+  "text": "Almost.",
+  "mood": "deadpan",
+  "voice": "bm_george"
+ },
+ {
+  "start": 131,
+  "end": 133.9,
+  "text": "BRRING! Zzz wakes up.",
+  "mood": "energetic",
+  "voice": "bm_george"
+ },
+ {
+  "start": 133.9,
+  "end": 136.6,
+  "text": "Five more minutes...",
+  "mood": "sleepy",
+  "voice": "bm_george"
+ },
+ {
+  "start": 136.6,
+  "end": 139.5,
+  "text": "The alarm rings again.",
+  "mood": "firm",
+  "voice": "bm_george"
+ },
+ {
+  "start": 139.7,
+  "end": 144.3,
+  "text": "Dreams fade fast. Catch them.",
+  "mood": "warm",
+  "voice": "bm_george"
+ },
+ {
+  "start": 144.3,
+  "end": 147,
+  "text": "Teens need 8 to 10 hours.",
+  "mood": "caring",
+  "voice": "bm_george"
+ },
+ {
+  "start": 147,
+  "end": 149.7,
+  "text": "Don't skip it.",
+  "mood": "firm",
+  "voice": "bm_george"
+ },
+ {
+  "start": 149.7,
+  "end": 152.4,
+  "text": "Tonight, your brain builds another world.",
+  "mood": "warm",
+  "voice": "bm_george"
+ },
+ {
+  "start": 152.4,
+  "end": 155.5,
+  "text": "Wish you a good sleep, every night.",
+  "mood": "soft",
+  "voice": "bm_george"
+ }
+]

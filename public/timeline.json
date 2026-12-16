@@ -1,0 +1,118 @@
+{
+ "fps": 24,
+ "bpm": 96,
+ "duration": 182,
+ "scenes": [
+  {
+   "id": "title",
+   "stage": {
+    "code": "WAKE",
+    "label": "睡前 · 清醒",
+    "waveHz": 11,
+    "color": "#ffd98a",
+    "bg": "rgba(20,16,40,0.72)"
+   },
+   "t0": 0,
+   "t1": 16,
+   "idx": 0
+  },
+  {
+   "id": "transition1",
+   "trans": "blink",
+   "stage": {
+    "code": "N1",
+    "label": "入睡 · 昏昏欲睡",
+    "waveHz": 7,
+    "color": "#9fd8f0",
+    "bg": "rgba(10,26,54,0.72)"
+   },
+   "t0": 16,
+   "t1": 32,
+   "idx": 1
+  },
+  {
+   "id": "dream1",
+   "trans": "blink",
+   "stage": {
+    "code": "N1–N2",
+    "label": "NREM · 浅睡",
+    "waveHz": 4.2,
+    "color": "#7fd8f0",
+    "bg": "rgba(8,28,58,0.72)"
+   },
+   "t0": 32,
+   "t1": 48,
+   "idx": 2
+  },
+  {
+   "id": "dream2",
+   "trans": "blink",
+   "stage": {
+    "code": "N3",
+    "label": "NREM · 深睡",
+    "waveHz": 1.6,
+    "color": "#5aa7d8",
+    "bg": "rgba(4,14,34,0.78)"
+   },
+   "t0": 48,
+   "t1": 72,
+   "idx": 3
+  },
+  {
+   "id": "dream3",
+   "trans": "glitch",
+   "stage": {
+    "code": "REM",
+    "label": "快速眼动 · 梦活跃期",
+    "waveHz": 9.5,
+    "color": "#e08fd8",
+    "bg": "rgba(30,10,44,0.74)"
+   },
+   "t0": 72,
+   "t1": 98,
+   "idx": 4
+  },
+  {
+   "id": "dream4",
+   "trans": "flash",
+   "stage": {
+    "code": "REM",
+    "label": "REM · 记忆巩固",
+    "waveHz": 8.5,
+    "color": "#b8a0e8",
+    "bg": "rgba(20,12,46,0.74)"
+   },
+   "t0": 98,
+   "t1": 112,
+   "idx": 5
+  },
+  {
+   "id": "dream5",
+   "trans": "page",
+   "stage": {
+    "code": "CYCLE",
+    "label": "睡眠周期 · 循环",
+    "waveHz": 5.5,
+    "color": "#8fd8c8",
+    "bg": "rgba(6,26,40,0.74)"
+   },
+   "t0": 112,
+   "t1": 131,
+   "idx": 6
+  },
+  {
+   "id": "wakeup",
+   "trans": "shock",
+   "stage": {
+    "code": "WAKE",
+    "label": "清晨 · 醒来",
+    "waveHz": 11,
+    "color": "#ffcf9a",
+    "bg": "rgba(30,22,12,0.7)"
+   },
+   "t0": 131,
+   "t1": 182,
+   "idx": 7
+  }
+ ]
+}
